@@ -1,91 +1,29 @@
-# 🧑‍💻 João Victor Azevedo Porto
+# João Victor Azevedo Porto
 
-**`Analista De Dados`**
+**Análise de Dados · BI · SQL** — João Pessoa, PB
 
-Me chamo João Victor Azevedo Porto, tenho 22 anos e sou natural da Paraiba. Atualmente, estou cursando Ciencia da computação no Uniesp Centro Universitario. Sou apaixonado por tecnologia e pela ciencia de dados. Meu objetivo é me tornar um Analista de Dados, utilizando a análise e visualização de informações para gerar insights que apoiem boas decisões.
+Transformo dados de negócio em indicadores confiáveis e dashboards que respondem perguntas reais: quanto vendemos, onde estamos perdendo, o que fazer a seguir. Meu foco é a parte que costuma dar errado: modelagem, granularidade e definição de métricas em SQL antes do primeiro gráfico.
 
-<p align="left">
-    <a href="https://github.com/joaovitor2410?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/joaovitor2410?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/joaovitor2410?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/joaovitor2410?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
+Estudante de Ciência da Computação (UNIESP) e monitor de Banco de Dados.
+
+📊 **Faço dashboards e análises para pequenas e médias empresas** (financeiro, vendas, operação), do dado bruto ao painel publicado, com treinamento para a equipe usar.
+→ [Portfólio](https://joaovictorporto.pages.dev) · [Fale comigo no WhatsApp](https://wa.me/5583996011134) · [joaov.datascience@gmail.com](mailto:joaov.datascience@gmail.com)
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### Projetos em destaque
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="SQL" 
-    title="SQL"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" 
-/>
+| Projeto | O que resolve | Stack |
+|---|---|---|
+| [**Olist — E-commerce Analytics**](https://github.com/joaovitor2410/olist_ecommerce-analytics) | 96 mil pedidos: vendas, atrasos por estado e o impacto do atraso na avaliação do cliente. Métricas conferidas entre Python e SQL. | PostgreSQL · Python · Power BI · DAX |
+| [**AnalisIA**](https://github.com/joaovitor2410/AnalisIA) | Agente de IA que responde perguntas em português com SQL, tabela e gráfico verificáveis. Aceita bases CSV/Parquet. [Testar online](https://jayv0001.streamlit.app/) | Python · Pydantic AI · DuckDB · Streamlit · MCP |
+| [**Brasileirão 2003–2024**](https://github.com/joaovitor2410/brasileirao-data-analysis) | Análise exploratória de 22 temporadas, incluindo a investigação de divergências na pontuação oficial. | Python · Pandas · Matplotlib |
+| [**Financial Control API**](https://github.com/joaovitor2410/Financial-control-api) | API REST para controle de receitas e despesas, com validação e tratamento centralizado de erros. | Java · Spring Boot · JPA · MySQL |
 
-<br/>
-<br/>
+### Ferramentas
 
-### 📊 Estatísticas
+`SQL` `PostgreSQL` `MySQL` `DuckDB` · `Power BI` `DAX` `Power Query` · `Python` `Pandas` `Streamlit` · `Java` `Spring Boot`
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=joaovitor2410&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
+---
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaovitor2410&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p>
-
+[LinkedIn](https://linkedin.com/in/joaovitorazevedoporto) · [Portfólio](https://joaovictorporto.pages.dev)
